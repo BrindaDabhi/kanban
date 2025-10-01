@@ -19,6 +19,7 @@ export default function Board() {
   const [columns, setColumns] = useState<ColumnItem[]>(initial);
   const [activeCard, setActiveCard] = useState<CardItem | null>(null);
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const handleDragStart = (event: any) => {
     const { active } = event;
     const { card } = active.data.current;
